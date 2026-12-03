@@ -1,0 +1,34 @@
+{
+  "start_frame": 1,
+  "end_frame": 49,
+  "rates": [
+    24,
+    "30000/1001"
+  ],
+  "tracks": {
+    "Main pose": [
+      {
+        "frame": 13,
+        "pose": "Turn"
+      },
+      {
+        "frame": 5,
+        "pose": "Ready"
+      },
+      {
+        "frame": 25,
+        "pose": "Coast"
+      }
+    ],
+    "Fin pose": [
+      {
+        "frame": 1,
+        "pose": "Level"
+      },
+      {
+        "frame": 37,
+        "pose": "Flick"
+      }
+    ]
+  }
+}
